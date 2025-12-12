@@ -1,0 +1,10 @@
+{
+    "game_name": "TicTacToe",
+    "version": "3.0",
+    "type": "CLI",
+    "desc": "Classic 3x3 strategy game",
+    "server_script": "server.py",
+    "client_script": "client.py",
+    "min_players": 2,
+    "max_players": 2
+}

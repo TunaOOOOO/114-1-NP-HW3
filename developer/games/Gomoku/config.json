@@ -1,0 +1,10 @@
+{
+    "game_name": "Gomoku",
+    "version": "1.0",
+    "type": "GUI",
+    "desc": "Five in a row",
+    "server_script": "server.py",
+    "client_script": "client.py",
+    "min_players": 2,
+    "max_players": 2
+}

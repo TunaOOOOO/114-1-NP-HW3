@@ -1,0 +1,10 @@
+{
+    "game_name": "GuessNumber",
+    "version": "2.0",
+    "type": "CLI",
+    "desc": "Guess the number",
+    "server_script": "server.py",
+    "client_script": "client.py",
+    "min_players": 3,
+    "max_players": 3
+}

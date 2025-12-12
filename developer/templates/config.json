@@ -1,0 +1,10 @@
+{
+    "game_name": "{{GAME_NAME}}",
+    "version": "1.0",
+    "type": "CLI",
+    "desc": "A new game created from template.",
+    "server_script": "server.py",
+    "client_script": "client.py",
+    "min_players": 2,
+    "max_players": 2
+}
